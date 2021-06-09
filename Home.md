@@ -3,3 +3,5 @@ Allows synchronisation of 2 HTML5 video and audio streams even on different tabs
 The streams will pause, play, change playback rate and seek together.
 
 You can check the Developer tools console for information.
+
+N.B. You may have to go to "chrome://extensions/" and click the reload icon for this extension if the delay does not show up on the green sync button.
